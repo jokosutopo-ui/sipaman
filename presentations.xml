@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<presentations version="7">
+	<presentation src="D:\DARI FILE ASUS CELERON\Opening Komplit Trial.pptx">
+		<resource src="quiz\quiz1.quiz"/>
+		<resource src="quiz\quiz2.quiz"/>
+		<resource src="quiz\quiz3.quiz"/>
+		<resource src="quiz\quiz4.quiz"/>
+		<resource src="quiz\quiz5.quiz"/>
+	</presentation>
+</presentations>
